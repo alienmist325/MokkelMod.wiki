@@ -26,3 +26,6 @@ Broodmother currently drops;
 100% 14-24 Carapace Segments
 
 100% 2-6 Antenna
+
+100% Treasure Bag (Broodmother)
+_In Expert Mode only._

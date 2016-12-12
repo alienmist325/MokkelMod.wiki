@@ -27,6 +27,11 @@ Broodmother currently drops;
 
 100% 2-6 Antenna
 
+100% Broodmother Wings
+
+_In Expert Mode only._
+
 100% Treasure Bag (Broodmother)
 
 _In Expert Mode only._
+

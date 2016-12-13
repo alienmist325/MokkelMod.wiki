@@ -40,3 +40,11 @@ _In Expert Mode only._
 
 The Book of Sandstorms is a magic weapon that fires dust tornado projectiles. Each tornado can pierce four times, dissipating after a small amount of time. They do not ricochet, and disappear upon colliding with objects. They also emit a small amount of light. It has a 33% (1/3) chance to drop from Broodmother.
 
+**BROODMOTHER SENTRY WEAPON PLACEHOLDER**
+-----------------------
+
+**Carapace Knives**
+-----------------------
+
+Carapace Knives are thrown consumable weapons that can pierce up to two enemies. They have a 30% chance of being retrievable after use, even after hitting enemies. Carapace Knives have a 75% (3/4) chance to drop from Broodmother, in 14-24 quantities.
+

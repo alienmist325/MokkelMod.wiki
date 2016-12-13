@@ -48,3 +48,8 @@ The Book of Sandstorms is a magic weapon that fires dust tornado projectiles. Ea
 
 Carapace Knives are thrown consumable weapons that can pierce up to two enemies. They have a 30% chance of being retrievable after use, even after hitting enemies. Carapace Knives have a 75% (3/4) chance to drop from Broodmother, in 14-24 quantities.
 
+**Carapace Segments**
+---------------------
+
+Carapace Segments are a material that drops from Broodmother. It cannot be placed. It takes 43 to craft a full set of Dune Armor, Which amounts to killing Broodmother atleast twice.
+

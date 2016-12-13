@@ -35,3 +35,8 @@ _In Expert Mode only._
 
 _In Expert Mode only._
 
+**Book Of Sandstorms**
+---------------------
+
+The Book of Sandstorms is a magic weapon that fires dust tornado projectiles. Each tornado can pierce four times, dissipating after a small amount of time. They do not ricochet, and disappear upon colliding with objects. They also emit a small amount of light. It has a 33% (1/3) chance to drop from Broodmother.
+

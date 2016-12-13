@@ -59,4 +59,7 @@ Carapace Segments are a material that drops from Broodmother. It cannot be place
 Antenna are a material that drops from Broodmother. It cannot be placed. It takes 14 to craft a full set of Dune Armor, Which amounts to killing Broodmother atleast twice.
 
 **Broodmother Wings**
+---------------------
+
+Broodmother Wings are a prehardmode Accessory that gives immunity from fall damage (except when the player is affected by the Stoned debuff), rendering the Lucky Horseshoe, Obsidian Horseshoe, Featherfall Potion, etc, They also allows people to glide while falling and moving to the left or right at the same time.
 

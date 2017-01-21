@@ -51,12 +51,12 @@ Carapace Knives are thrown consumable weapons that can pierce up to two enemies.
 **Carapace Segments**
 ---------------------
 
-Carapace Segments are a material that drops from Broodmother. It cannot be placed. It takes 43 to craft a full set of Dune Armor, Which amounts to killing Broodmother atleast twice.
+Carapace Segments are a material that drops from Broodmother. They cannot be placed. It takes 43 to craft a full set of Dune Armor, Which amounts to killing Broodmother at least twice.
 
-**Antenna**
+**Antennae**
 --------------------
 
-Antenna are a material that drops from Broodmother. It cannot be placed. It takes 14 to craft a full set of Dune Armor, Which amounts to killing Broodmother atleast twice.
+Antennae are a material that drops from Broodmother. They cannot be placed. It takes 14 to craft a full set of Dune Armor, Which amounts to killing Broodmother at least twice.
 
 **Broodmother Wings**
 ---------------------
